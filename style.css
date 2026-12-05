@@ -1,0 +1,102 @@
+h1{
+    text-align: center;
+}
+button{
+    text-align: center;
+}
+body{
+    text-align: center;
+}
+.teju{
+    border-radius: 50%;
+}
+.skills{
+    text-align: center;
+    padding: 30px;
+}
+.skills h1{
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+.Skill{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px;
+    font-size: 24px;
+}
+.skill i{
+font-size: 35px;
+}
+.PYTHON{color: #3776AB;}
+.HTML{color: #E34F26;}
+.CSS{color:#D6B800;}
+body{
+    margin: 0;
+    padding: 30px;
+    font-family: 'poppins',Arial,sans-serif;
+    background: linear-gradient(
+        135deg,
+        #1a1025,
+        #45143e,
+        #21132f,
+        #101827
+    );
+    background-attachment: fixed;
+    color: #fff0f6;
+    line-heignt:1.8;
+    h1,h2{
+        color:#ff79c6;
+        text-align: center;
+        text-shadow: 0 0 12px#ff1493;
+    }
+    p{
+        color: #fce7f3;
+        font-size: 17px;
+    }
+    section{
+        background: rgba(255,255,255,0.06);
+        border: 1px solid rgba(255,121,198,0.35);
+        border-radius: 18px;
+        padding: 25px;
+        margin: 25px auto;
+        max-width: 900px;
+        box-shadow: 0 8px25px rgba(0,0,0,0.2);
+    }
+    a{
+        color: #ff9de2;
+        text-decoration:underline;
+        text-shadow: 0 0 10px #ff79c6;
+    }
+    .skill{
+        background: rgba(255,121,198,0.12);
+        border: 1px solid #ff79c6;
+        color: #ffe4f2;
+        border-radius: 12px;
+        padding: 12px20px;
+        text-align: center;
+        transition: 0.3s;
+    }
+    .contact{
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+    @media(max: width: 600px){
+        body{
+            padding: 12px;
+        }
+        section{
+            padding: 16px;
+            margin: 15px auto;
+        }
+        p{
+            font-size: 15px;
+        }
+    }
+}
+.python-icon{
+    width: 100px;
+    height: 100px;
+    font-size: 40px;
+}
